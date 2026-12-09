@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project": "rennanbrasileiro/sefaz-rpa-integrado",
+  "library": {
+    "repository": "rennanbrasileiro/rb-hub-ai-source-library",
+    "commit": "c59d5430015678920e2bc3ad5c45f091d0751c4d"
+  },
+  "architecture": "Scripts e fluxos versionados",
+  "assets": [
+    {
+      "id": "playwright",
+      "purpose": "Validar regressão dos fluxos autorizados contra fixtures locais",
+      "mode": "existing_dependency",
+      "dependency": {
+        "name": "playwright",
+        "constraint": "^1.40.0"
+      },
+      "repo": "microsoft/playwright",
+      "sha": "a6fb02f5aa494764a21a637f2db6ea1031461935",
+      "license": "Apache-2.0"
+    }
+  ]
+}
